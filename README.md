@@ -1,7 +1,9 @@
 # Wellnex-Architecture
 
 ## AI-Powered Digital Wellness Platform – System Architecture
-<img width="558" height="595" alt="Screenshot 2025-11-03 at 4 53 37 PM" src="https://github.com/user-attachments/assets/35292d18-9d34-4f3b-abad-39cb3bb0d5e8" />
+<!-- <img width="558" height="595" alt="Screenshot 2025-11-03 at 4 53 37 PM" src="https://github.com/user-attachments/assets/35292d18-9d34-4f3b-abad-39cb3bb0d5e8" /> -->
+<img width="1716" height="1818" alt="image" src="https://github.com/user-attachments/assets/f77b4190-1219-4d3d-9a33-42c252cc62f9" />
+
 
 
 ## Overview
